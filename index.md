@@ -4,3 +4,4 @@ title: Blogging Like a Hacker
 ---
 
 <h1>{{ page.food }}</h1>
+<p>normaler Text</p>
